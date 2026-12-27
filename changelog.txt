@@ -7,6 +7,15 @@ Known Issues:
 	> Wars against federations have the first word in the federation's name repeated at the end. Also no idea why this happens.
 	> Localisation in other languages just... *Don't want to work*, apparently.
 
+Version 3.1:
+	* Updated for 4.6.*;
+	* Fixed names that came out blank or cut off: two formats were missing closing brackets, and names based on the defender's capital no longer get used if there isn't one;
+	* Wars against nomads now use the name of their Arkship instead of a system;
+	* New - Names for the war goals that were missing, including nomads, ideologies, hegemonies, the galactic imperium, colossi, crises, the Shroud and proxy wars;
+	* Existing names now also cover the newer variants of their war goals;
+	* Names for wars by and against machine empires now actually show up;
+	* Corporate names now apply to every type of megacorporation.
+
 Version 3.0.2:
 	* Updated for 3.12.*.
 

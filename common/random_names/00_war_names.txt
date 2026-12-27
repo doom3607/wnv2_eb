@@ -346,15 +346,6 @@ war_name_parts_list = {
 	}
 }
 
-### NEWER VANILLA NAME PART LISTS - just the galatron, lmao
-
-war_name_parts_list = {
-	key = "galatron_war_names"
-	parts = {
-		War_for_the_Galatron = 1
-	}
-}
-
 ### IRDP-ADDED NAME PARTS
 war_name_parts_list = {		# Can never go wrong with a 'the'
 	key = "wnv_the"
@@ -385,6 +376,289 @@ war_name_parts_list = {
 		Aggression = 1
 		Plundering_Campaign = 1
 		Assault = 1
+	}
+}
+
+### NAME PARTS FOR WAR GOALS ADDED UP TO 4.6
+
+war_name_parts_list = {
+	key = "blaze_war_names"
+	parts = {
+		wnv_Scorching = 1
+		wnv_Immolation = 1
+		wnv_Incineration = 1
+		wnv_Cleansing_Blaze = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "assimilation_war_names"
+	parts = {
+		wnv_Assimilation = 1
+		wnv_Forced_Integration = 1
+		wnv_Mass_Augmentation = 1
+		wnv_Synchronization = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "expel_corp_war_names"
+	parts = {
+		wnv_Embargo_War = 1
+		wnv_Trade_War = 1
+		wnv_Expulsion_War = 1
+		wnv_War_of_Expropriation = 1
+		wnv_Nationalization_Conflict = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "galatron_war_names"
+	parts = {
+		wnv_War_for_the_Galatron = 1
+		wnv_Galatron_War = 1
+		wnv_Galatron_Crisis = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "colossus_war_names"
+	parts = {
+		wnv_Total_War = 1
+		wnv_Apocalypse_War = 1
+		wnv_World_Breaker_War = 1
+		wnv_War_of_Extinction = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "eaten_star_war_names"
+	parts = {
+		wnv_Star_Eater_War = 1
+		wnv_War_of_the_Lost_Sun = 1
+		wnv_Dead_Star_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "wipe_them_out_war_names"
+	parts = {
+		wnv_War_of_Annihilation = 1
+		wnv_War_of_Eradication = 1
+		wnv_Extermination_War = 1
+		wnv_Doomsday_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "inclusion_war_names"
+	parts = {
+		wnv_Imposed_Inclusion = 1
+		wnv_Forced_Induction = 1
+		wnv_Absorption = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "hegemony_war_names"
+	parts = {
+		wnv_Hegemony_War = 1
+		wnv_War_of_Supremacy = 1
+		wnv_Hegemonic_Expansion = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "secession_war_names"
+	parts = {
+		wnv_War_of_Secession = 1
+		wnv_Secession_Crisis = 1
+		wnv_Breakaway_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "allegiance_war_names"
+	parts = {
+		wnv_War_of_Allegiance = 1
+		wnv_Fealty_War = 1
+		wnv_War_of_Divided_Loyalties = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "counterattack_war_names"
+	parts = {
+		wnv_Counterattack = 1
+		wnv_Counteroffensive = 1
+		wnv_Retaliation = 1
+		wnv_Reprisal = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "payback_war_names"
+	parts = {
+		wnv_War_of_Vengeance = 1
+		wnv_War_of_Retribution = 1
+		wnv_Payback_War = 1
+		wnv_Reckoning = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "payback_msi_war_names"
+	parts = {
+		wnv_Asset_Recovery_Campaign = 1
+		wnv_Impoundment_Campaign = 1
+		wnv_Debt_Collection = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "bad_contact_war_names"
+	parts = {
+		wnv_First_Contact_War = 1
+		wnv_Contact_Crisis = 1
+		wnv_Misunderstanding = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "entertainment_war_names"
+	parts = {
+		wnv_Blood_Sport = 1
+		wnv_Grand_Hunt = 1
+		wnv_Great_Game = 1
+		wnv_War_Games = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "imperial_crusade_war_names"
+	parts = {
+		wnv_Imperial_Crusade = 1
+		wnv_Imperial_Campaign = 1
+		wnv_Imperial_Offensive = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "imperial_rebuke_war_names"
+	parts = {
+		wnv_Imperial_Rebuke = 1
+		wnv_Imperial_Censure = 1
+		wnv_Imperial_Reprimand = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "council_seat_war_names"
+	parts = {
+		wnv_Council_Seat_War = 1
+		wnv_Trial_of_Advancement = 1
+		wnv_Imperial_Power_Struggle = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "restore_community_war_names"
+	parts = {
+		wnv_War_of_Restoration = 1
+		wnv_Anti_Imperial_War = 1
+		wnv_War_against_the_Imperium = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "proxy_war_names"
+	parts = {
+		wnv_Proxy_War = 1
+		wnv_Shadow_War = 1
+		wnv_War_of_Whispers = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "psionic_war_names"
+	parts = {
+		wnv_Psionic_War = 1
+		wnv_Mind_War = 1
+		wnv_Shroud_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "devour_war_names"
+	parts = {
+		wnv_Devouring_War = 1
+		wnv_War_of_Endless_Hunger = 1
+		wnv_Great_Devouring = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "eotc_war_names"
+	parts = {
+		wnv_Final_War = 1
+		wnv_War_of_the_Last_Cycle = 1
+		wnv_Cycle_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "against_eotc_war_names"
+	parts = {
+		wnv_Cycle_Breakers_War = 1
+		wnv_Last_Stand = 1
+		wnv_War_against_the_End = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "impose_ideology_war_names"
+	parts = {
+		wnv_Ideological_War = 1
+		wnv_Doctrinal_War = 1
+		wnv_Culture_War = 1
+		wnv_War_of_Ideas = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "nomad_raid_war_names"
+	parts = {
+		wnv_Nomadic_Raid = 1
+		wnv_Wayline_Raid = 1
+		wnv_Plundering_Incursion = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "raid_contract_war_names"
+	parts = {
+		wnv_Contract_Raid = 1
+		wnv_Hired_Raid = 1
+		wnv_Raiding_Contract = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "expel_nomads_war_names"
+	parts = {
+		wnv_War_of_Demarcation = 1
+		wnv_Expulsion_War = 1
+		wnv_Trespass_War = 1
+		wnv_Waystation_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "satrapies_war_names"
+	parts = {
+		wnv_Satrapization = 1
+		wnv_Great_Conquest = 1
+		wnv_Khan_s_Conquest = 1
 	}
 }
 
@@ -446,15 +720,41 @@ war_name_format = {
             }
             attacker = {
 				has_federation = no
-				NOT = { has_government = gov_megacorporation }
+				is_megacorp = no
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<conquest_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<conquest_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Terran Conquest of Deneb - a bit awkward, but I don't think we can call for specific claimed systems
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_conquest
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+				is_megacorp = no
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<conquest_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Conquest of (Arkship name) - a bit awkward, but I don't think we can call for specific claimed systems
 
 # Conquest - Attacker Federation
 war_name_format = {
@@ -470,12 +770,37 @@ war_name_format = {
 				has_federation = yes
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAllianceName] {AofB{<conquest_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<conquest_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Stellar Federation Conquest of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_conquest
+                owner = attacker
+            }
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<conquest_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Stellar Federation Conquest of (Arkship name)
 
 # Conquest - Defender Federation
 war_name_format = {
@@ -510,15 +835,41 @@ war_name_format = {
             }
             attacker = {
 				has_federation = no
-				has_government = gov_megacorporation
+				is_megacorp = yes
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_conquest_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_conquest_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Terran Hostile Takeover of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_conquest
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+				is_megacorp = yes
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_conquest_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Hostile Takeover of (Arkship name)
 
 ### SUBJUGATION WARS
 
@@ -528,21 +879,91 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_subjugation
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ae_domination
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_scion
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ideological_subjugation
+					owner = attacker
+				}
+			}
             attacker = {
 				has_federation = no
-				NOT = { has_government = gov_megacorporation }
+				is_megacorp = no
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<subjugation_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<subjugation_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Terran Subjugation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ae_domination
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_scion
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ideological_subjugation
+					owner = attacker
+				}
+			}
+            attacker = {
+				has_federation = no
+				is_megacorp = no
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<subjugation_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Subjugation of (Arkship name)
 
 # Subjugation - Attacker Federation
 war_name_format = {
@@ -550,20 +971,89 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_subjugation
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ae_domination
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_scion
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ideological_subjugation
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = yes
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAllianceName] {AofB{<subjugation_war_names> {[This.MainDefender.Capital.System.GetName]}}}}"
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<subjugation_war_names> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
 }	# Stellar Federation Subjugation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ae_domination
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_scion
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ideological_subjugation
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<subjugation_war_names> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Stellar Federation Subjugation of (Arkship name)
 
 # Subjugation - Defender Federation
 war_name_format = {
@@ -571,10 +1061,32 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_subjugation
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ae_domination
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_scion
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ideological_subjugation
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = no
 			}
@@ -592,21 +1104,91 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_subjugation
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ae_domination
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_scion
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ideological_subjugation
+					owner = attacker
+				}
+			}
             attacker = {
 				has_federation = no
-				has_government = gov_megacorporation
+				is_megacorp = yes
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_subjugation_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_subjugation_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Terran Acquisition of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ae_domination
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_scion
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ideological_subjugation
+					owner = attacker
+				}
+			}
+            attacker = {
+				has_federation = no
+				is_megacorp = yes
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_subjugation_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Acquisition of (Arkship name)
 
 ### TRIBUTE WARS
 
@@ -616,21 +1198,59 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_tribute
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+			}
             attacker = {
 				has_federation = no
-				NOT = { has_government = gov_megacorporation }
+				is_megacorp = no
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<tribute_war_names> [This.MainDefender.Capital.System.GetName]}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<tribute_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Terran Pacification of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+			}
+            attacker = {
+				has_federation = no
+				is_megacorp = no
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<tribute_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Pacification of (Arkship name)
 
 # Tribute - Attacker Federation
 war_name_format = {
@@ -638,20 +1258,57 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_tribute
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = yes
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAllianceName] {AofB{<tribute_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<tribute_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Stellar Federation Pacification of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<tribute_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Stellar Federation Pacification of (Arkship name)
 
 # Tribute - Defender Federation
 war_name_format = {
@@ -659,10 +1316,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_tribute
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = no
 			}
@@ -680,21 +1343,59 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_tribute
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+			}
             attacker = {
 				has_federation = no
-				has_government = gov_megacorporation
+				is_megacorp = yes
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_tribute_war_names> against {[This.MainDefender.Capital.System.GetName]}}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_tribute_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Terran Enforced Sponsorship of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+			}
+            attacker = {
+				has_federation = no
+				is_megacorp = yes
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_tribute_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Enforced Sponsorship of (Arkship name)
 
 ### FORCE IDEOLOGY WARS
 
@@ -704,20 +1405,65 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_force_ideology
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_force_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_impose_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_force_ideology
+					owner = attacker
+				}
+			}
             attacker = {
 				has_federation = no
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<force_ideology_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<force_ideology_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Terran Domination of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_force_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_impose_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_force_ideology
+					owner = attacker
+				}
+			}
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<force_ideology_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Domination of (Arkship name)
 
 # Force Ideology - Attacker Federation
 war_name_format = {
@@ -725,20 +1471,65 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_force_ideology
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_force_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_impose_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_force_ideology
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = yes
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAllianceName] {AofB{<force_ideology_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<force_ideology_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Stellar Federation Domination of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_force_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_impose_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_force_ideology
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<force_ideology_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Stellar Federation Domination of (Arkship name)
 
 # Force Ideology - Defender Federation
 war_name_format = {
@@ -746,10 +1537,20 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_force_ideology
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_force_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_impose_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_force_ideology
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = no
 			}
@@ -769,10 +1570,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_humiliation
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_humiliation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_msi_humiliation
+					owner = attacker
+				}
+			}
             attacker = {
 				has_federation = no
 			}
@@ -790,20 +1597,57 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_humiliation
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_humiliation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_msi_humiliation
+					owner = attacker
+				}
+			}
             attacker = {
 				has_federation = no
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<humiliation_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<humiliation_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Terran Humiliation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_humiliation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_msi_humiliation
+					owner = attacker
+				}
+			}
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<humiliation_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Humiliation of (Arkship name)
 
 # Humiliation - Attacker Federation
 war_name_format = {
@@ -811,20 +1655,57 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_humiliation
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_humiliation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_msi_humiliation
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = yes
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAllianceName] {AofB{<humiliation_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<humiliation_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Stellar Federation Humiliation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_humiliation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_msi_humiliation
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<humiliation_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Stellar Federation Humiliation of (Arkship name)
 
 # Humiliation - Defender Federation
 war_name_format = {
@@ -832,10 +1713,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_humiliation
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_humiliation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_msi_humiliation
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = no
 			}
@@ -863,7 +1750,55 @@ war_name_format = {
 				using_war_goal = {
 					type = wg_end_threat_swarm
 					owner = attacker
-				}				
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_ae_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_psionics
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_assimilators
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_colossus
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_ae
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_synth_queen
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_crisis
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_heir_khan
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_dyson_gun
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_renegade_containment
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_revenge_for_eaten_star
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_renegade_containment
+					owner = attacker
+				}
 			}
             attacker = {
 				has_federation = no
@@ -890,7 +1825,55 @@ war_name_format = {
 				using_war_goal = {
 					type = wg_end_threat_swarm
 					owner = attacker
-				}				
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_ae_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_psionics
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_assimilators
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_colossus
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_ae
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_synth_queen
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_crisis
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_heir_khan
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_dyson_gun
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_renegade_containment
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_revenge_for_eaten_star
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_renegade_containment
+					owner = attacker
+				}
 			}
 			attacker = {
 				has_federation = yes
@@ -917,18 +1900,145 @@ war_name_format = {
 				using_war_goal = {
 					type = wg_end_threat_swarm
 					owner = attacker
-				}				
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_ae_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_psionics
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_assimilators
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_colossus
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_ae
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_synth_queen
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_crisis
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_heir_khan
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_dyson_gun
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_renegade_containment
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_revenge_for_eaten_star
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_renegade_containment
+					owner = attacker
+				}
 			}
             attacker = {
 				has_federation = no
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<onesided_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<onesided_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Terran Defiance of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_end_threat
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_swarm
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_ae_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_psionics
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_assimilators
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_colossus
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_ae
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_synth_queen
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_crisis
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_heir_khan
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_dyson_gun
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_renegade_containment
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_revenge_for_eaten_star
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_renegade_containment
+					owner = attacker
+				}
+			}
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<onesided_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Defiance of (Arkship name)
 
 # Protection - Attacker Federation
 war_name_format = {
@@ -944,18 +2054,145 @@ war_name_format = {
 				using_war_goal = {
 					type = wg_end_threat_swarm
 					owner = attacker
-				}				
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_ae_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_psionics
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_assimilators
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_colossus
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_ae
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_synth_queen
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_crisis
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_heir_khan
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_dyson_gun
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_renegade_containment
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_revenge_for_eaten_star
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_renegade_containment
+					owner = attacker
+				}
 			}
 			attacker = {
 				has_federation = yes
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAllianceName] {AofB{<onesided_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<onesided_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Stellar Federation Defiance of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_end_threat
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_swarm
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_ae_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_psionics
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_assimilators
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_colossus
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_ae
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_synth_queen
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_crisis
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_heir_khan
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_dyson_gun
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_renegade_containment
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_revenge_for_eaten_star
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_renegade_containment
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<onesided_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Stellar Federation Defiance of (Arkship name)
 
 ### CLEANSING PURIFIERS WAR NAMES
 
@@ -965,21 +2202,59 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_cleansing
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_cleansing
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_cleansing_vs_fe
+					owner = attacker
+				}
+			}
             attacker = {
 				has_federation = no
 				has_valid_civic = civic_fanatic_purifiers
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<cleansing_pur_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<cleansing_pur_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Human Cleansing of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_cleansing
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_cleansing_vs_fe
+					owner = attacker
+				}
+			}
+            attacker = {
+				has_federation = no
+				has_valid_civic = civic_fanatic_purifiers
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<cleansing_pur_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Human Cleansing of (Arkship name)
 
 # Cleansing Purifiers - Defender Federation
 war_name_format = {
@@ -987,10 +2262,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_cleansing
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_cleansing
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_cleansing_vs_fe
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = no
 				has_valid_civic = civic_fanatic_purifiers
@@ -1011,10 +2292,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_cleansing
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_cleansing
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_cleansing_vs_fe
+					owner = attacker
+				}
+			}
             attacker = {
 				has_federation = no
 				has_valid_civic = civic_machine_terminator
@@ -1033,10 +2320,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_cleansing
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_cleansing
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_cleansing_vs_fe
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = no
 				has_valid_civic = civic_machine_terminator
@@ -1057,10 +2350,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_absorption
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_absorption
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_absorption_vs_fe
+					owner = attacker
+				}
+			}
             attacker = {
 				has_federation = no
 			}
@@ -1078,10 +2377,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_absorption
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_absorption
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_absorption_vs_fe
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = no
 			}
@@ -1109,12 +2414,37 @@ war_name_format = {
 				has_federation = no
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {<fe_humiliation_war_names> {<against_wnv> {[This.MainDefender.Capital.System.GetName]}}}}"
+	format = "{[This.MainAttacker.GetAdj] {<fe_humiliation_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
 }	# Oldoid Punitive Expedition against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_fe_humiliation
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<fe_humiliation_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Oldoid Punitive Expedition against (Arkship name)
 
 # Fallen Empire Humiliation - Defender Federation
 war_name_format = {
@@ -1145,20 +2475,57 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_fe_stop_atrocities
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_fe_stop_atrocities
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_stop_atrocities
+					owner = attacker
+				}
+			}
             attacker = {
 				has_federation = no
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {<fe_stop_atrocities_war_names> {<against_wnv> {[This.MainDefender.Capital.System.GetName]}}}}"
+	format = "{[This.MainAttacker.GetAdj] {<fe_stop_atrocities_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
 }	# Oldoid Moral Intervention against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_fe_stop_atrocities
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_stop_atrocities
+					owner = attacker
+				}
+			}
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<fe_stop_atrocities_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Oldoid Moral Intervention against (Arkship name)
 
 # Fallen Empire Stop Atrocities - Defender Federation
 war_name_format = {
@@ -1166,10 +2533,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 999
-			using_war_goal = {
-                type = wg_fe_stop_atrocities
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_fe_stop_atrocities
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_stop_atrocities
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = no
 			}
@@ -1241,12 +2614,37 @@ war_name_format = {
 				has_federation = no
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<fe_cleanse_holy_worlds_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<fe_cleanse_holy_worlds_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Oldoid Holy Purge of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_fe_cleanse_holy_worlds
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<fe_cleanse_holy_worlds_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Oldoid Holy Purge of (Arkship name)
 
 # Fallen Empire Cleanse Holy Worlds - Defender Federation
 war_name_format = {
@@ -1406,12 +2804,33 @@ war_name_format = {
 				exists = overlord
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				is_same_value = prev.attacker.overlord				
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {<rebellion_names> {<against_wnv> {[This.MainDefender.Capital.System.GetName]}}}}"
+	format = "{[This.MainAttacker.GetAdj] {<rebellion_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
 }	# Terran Revolt against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			attacker = {
+				exists = overlord
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				is_same_value = prev.attacker.overlord				
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<rebellion_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Terran Revolt against (Arkship name)
 
 
 #---- overlords going to war with subjects ----#
@@ -1421,6 +2840,8 @@ war_name_format = {
 		modifier = {
 			add = 999
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				exists = overlord
 			}
 			attacker = {
@@ -1428,8 +2849,27 @@ war_name_format = {
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<reclamation_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<reclamation_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Terran Reclamation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				exists = overlord
+			}
+			attacker = {
+				is_same_value = prev.defender.overlord
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<reclamation_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Reclamation of (Arkship name)
 
 war_name_format = {
 	random_weight = {
@@ -1497,24 +2937,10 @@ war_name_format = {
 		modifier = {
 			add = 999
 			attacker = {
-				NOT = {
-						has_government = "gov_machine_empire"
-						has_government = "gov_machine_terminator"
-						has_government = "gov_machine_servitor"
-						has_government = "gov_machine_assimilator"
-						has_government = "gov_machine_research"
-						has_government = "gov_machine_industrial"
-						has_government = "gov_ancient_machine_intelligence"
-					}
+				is_machine_empire = no
 			}
 			defender = {
-				has_government = "gov_machine_empire"
-				has_government = "gov_machine_terminator"
-				has_government = "gov_machine_servitor"
-				has_government = "gov_machine_assimilator"
-				has_government = "gov_machine_research"
-				has_government = "gov_machine_industrial"
-				has_government = "gov_ancient_machine_intelligence"		
+				is_machine_empire = yes
 			}
 		}
 	}
@@ -1528,29 +2954,36 @@ war_name_format = {
 		modifier = {
 			add = 999
 			attacker = {
-				has_government = "gov_machine_empire"
-				has_government = "gov_machine_terminator"
-				has_government = "gov_machine_servitor"
-				has_government = "gov_machine_assimilator"
-				has_government = "gov_machine_research"
-				has_government = "gov_machine_industrial"
-				has_government = "gov_ancient_machine_intelligence"
+				is_machine_empire = yes
 			}
 			defender = {
-				NOT = {
-					has_government = "gov_machine_empire"
-					has_government = "gov_machine_terminator"
-					has_government = "gov_machine_servitor"
-					has_government = "gov_machine_assimilator"
-					has_government = "gov_machine_research"
-					has_government = "gov_machine_industrial"
-					has_government = "gov_ancient_machine_intelligence"
-					}			
+				exists = capital_scope
+				is_nomadic = no
+				is_machine_empire = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<robot_purge_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<robot_purge_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Robot Deletion of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			attacker = {
+				is_machine_empire = yes
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				is_machine_empire = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<robot_purge_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Robot Deletion of (Arkship name)
 
 
 
@@ -1594,12 +3027,36 @@ war_name_format = {
 					}	
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no	
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {AofB{<slaughter_names> [This.MainDefender.Capital.System.GetName]}}}"
+	format = "{[This.MainAttacker.GetAdj] {AofB{<slaughter_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
 }	# Oldoid Slaughter of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 500
+			attacker = {
+				OR = {
+						is_country_type = fallen_empire	
+						is_country_type = awakened_fallen_empire
+					}	
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no	
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<slaughter_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Oldoid Slaughter of (Arkship name)
 
 
 #---- wars between fallen / awakened empires, and federations ----#
@@ -1667,6 +3124,8 @@ war_name_format = {
 					}	
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				NOT = {
 						has_government = gov_theocratic_monarchy
 						has_government = gov_theocratic_dictatorship
@@ -1679,8 +3138,43 @@ war_name_format = {
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {<crusade_names> {<against_wnv> {[This.MainDefender.Capital.System.GetName]}}}}"
+	format = "{[This.MainAttacker.GetAdj] {<crusade_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
 }	# Terran Crusade against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			attacker = {
+				OR = {						
+						has_government = gov_theocratic_monarchy
+						has_government = gov_theocratic_dictatorship
+						has_government = gov_theocratic_oligarchy
+						has_government = gov_theocratic_republic
+						has_government = gov_celestial_empire
+						has_government = gov_divine_empire
+						has_government = gov_holy_tribunal
+					}	
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				NOT = {
+						has_government = gov_theocratic_monarchy
+						has_government = gov_theocratic_dictatorship
+						has_government = gov_theocratic_oligarchy
+						has_government = gov_theocratic_republic
+						has_government = gov_celestial_empire
+						has_government = gov_divine_empire
+						has_government = gov_holy_tribunal
+					}	
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<crusade_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Terran Crusade against (Arkship name)
 
 
 #---- wars declared on non-spiritualist empires, by spiritualists ----#
@@ -1713,7 +3207,7 @@ war_name_format = {
 			}
 		}
 	}
-	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <secular_war_names>}"
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <secular_war_names>}}"
 }	# Terran-Man Infidel's War
 
 
@@ -1773,12 +3267,40 @@ war_name_format = {
 				}	
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {AofB{<conquest_war_names> [This.MainDefender.Capital.System.GetName]}}}}"
+	format = "{[This.MainAttacker.Ruler.GetFirstName]{<empire_leaders> {AofB{<conquest_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
 }	# Smith's Conquest of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			using_war_goal = {
+                type = wg_conquest
+                owner = attacker
+            }
+			attacker = {
+				OR = {
+					has_ethic = ethic_militarist
+					has_ethic = ethic_fanatic_militarist
+				}	
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.Ruler.GetFirstName]{<empire_leaders> {AofB{<conquest_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Smith's Conquest of (Arkship name)
 
 # Conquest vs. Federation
 war_name_format = {
@@ -1802,7 +3324,7 @@ war_name_format = {
 			}
 		}
 	}
-	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {AofB{<conquest_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+	format = "{[This.MainAttacker.Ruler.GetFirstName]{<empire_leaders> {AofB{<conquest_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
 }	# Smith's Conquest of the Planetary Coalition
 
 # Subjugation vs. No Federation
@@ -1811,10 +3333,32 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 700
-			using_war_goal = {
-                type = wg_subjugation
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ae_domination
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_scion
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ideological_subjugation
+					owner = attacker
+				}
+			}
 			attacker = {
 				OR = {
 					has_ethic = ethic_militarist
@@ -1822,12 +3366,62 @@ war_name_format = {
 				}	
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {AofB{<subjugation_war_names> [This.MainDefender.Capital.System.GetName]}}}}"
+	format = "{[This.MainAttacker.Ruler.GetFirstName]{<empire_leaders> {AofB{<subjugation_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
 }	# Smith's Subjugation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			OR = {
+				using_war_goal = {
+					type = wg_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ae_domination
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_scion
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ideological_subjugation
+					owner = attacker
+				}
+			}
+			attacker = {
+				OR = {
+					has_ethic = ethic_militarist
+					has_ethic = ethic_fanatic_militarist
+				}	
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.Ruler.GetFirstName]{<empire_leaders> {AofB{<subjugation_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Smith's Subjugation of (Arkship name)
 
 # Subjugation vs. Federation
 war_name_format = {
@@ -1835,10 +3429,32 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 700
-			using_war_goal = {
-                type = wg_subjugation
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ae_domination
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_scion
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ideological_subjugation
+					owner = attacker
+				}
+			}
 			attacker = {
 				OR = {
 					has_ethic = ethic_militarist
@@ -1851,7 +3467,7 @@ war_name_format = {
 			}
 		}
 	}
-	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {AofB{<subjugation_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+	format = "{[This.MainAttacker.Ruler.GetFirstName]{<empire_leaders> {AofB{<subjugation_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
 }	# Smith's Subjugation of the Planetary Coalition
 
 # Tribute vs. No Federation
@@ -1860,10 +3476,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 700
-			using_war_goal = {
-                type = wg_tribute
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+			}
 			attacker = {
 				OR = {
 					has_ethic = ethic_militarist
@@ -1871,12 +3493,46 @@ war_name_format = {
 				}
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {AofB{<tribute_war_names> [This.MainDefender.Capital.System.GetName]}}}}"
+	format = "{[This.MainAttacker.Ruler.GetFirstName]{<empire_leaders> {AofB{<tribute_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
 }	# Smith's Pacification of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			OR = {
+				using_war_goal = {
+					type = wg_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+			}
+			attacker = {
+				OR = {
+					has_ethic = ethic_militarist
+					has_ethic = ethic_fanatic_militarist
+				}
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.Ruler.GetFirstName]{<empire_leaders> {AofB{<tribute_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Smith's Pacification of (Arkship name)
 
 # Tribute vs. Federation
 war_name_format = {
@@ -1884,10 +3540,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 700
-			using_war_goal = {
-                type = wg_tribute
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+			}
 			attacker = {
 				OR = {
 					has_ethic = ethic_militarist
@@ -1900,7 +3562,7 @@ war_name_format = {
 			}
 		}
 	}
-	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {AofB{<tribute_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+	format = "{[This.MainAttacker.Ruler.GetFirstName]{<empire_leaders> {AofB{<tribute_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
 }	# Smith's Pacification of the Planetary Coalition
 
 # Plunder vs. No Federation
@@ -1909,10 +3571,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 700
-			using_war_goal = {
-                type = wg_plunder
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_plunder
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_plunder_raid
+					owner = attacker
+				}
+			}
 			attacker = {
 				OR = {
 					has_ethic = ethic_militarist
@@ -1920,12 +3588,46 @@ war_name_format = {
 				}
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {<despoliation_war_names> {<against_wnv> {[This.MainDefender.Capital.System.GetName]}}}}}"
+	format = "{[This.MainAttacker.Ruler.GetFirstName]{<empire_leaders> {<despoliation_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}}"
 }	# Smith's War of Aggression against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			OR = {
+				using_war_goal = {
+					type = wg_plunder
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_plunder_raid
+					owner = attacker
+				}
+			}
+			attacker = {
+				OR = {
+					has_ethic = ethic_militarist
+					has_ethic = ethic_fanatic_militarist
+				}
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.Ruler.GetFirstName]{<empire_leaders> {<despoliation_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}}"
+}	# Smith's War of Aggression against (Arkship name)
 
 # Plunder vs. Federation
 war_name_format = {
@@ -1933,10 +3635,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 700
-			using_war_goal = {
-                type = wg_plunder
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_plunder
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_plunder_raid
+					owner = attacker
+				}
+			}
 			attacker = {
 				OR = {
 					has_ethic = ethic_militarist
@@ -1949,7 +3657,7 @@ war_name_format = {
 			}
 		}
 	}
-	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {<despoliation_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}}"
+	format = "{[This.MainAttacker.Ruler.GetFirstName]{<empire_leaders> {<despoliation_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}}"
 }	# Smith's War of Aggression against the Planetary Coalition
 
 
@@ -1961,20 +3669,57 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 700
-			using_war_goal = {
-                type = wg_plunder
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_plunder
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_plunder_raid
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = no
 			}
 			defender = {
+				exists = capital_scope
+				is_nomadic = no
 				has_federation = no
 			}
 		}
 	}
-	format = "{[This.MainAttacker.GetAdj] {<despoliation_war_names> {<against_wnv> {[This.MainDefender.Capital.System.GetName]}}}}"
+	format = "{[This.MainAttacker.GetAdj] {<despoliation_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
 }	# Terran War of Aggression against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			OR = {
+				using_war_goal = {
+					type = wg_plunder
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_plunder_raid
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				exists = capital_scope
+				is_nomadic = yes
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<despoliation_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Terran War of Aggression against (Arkship name)
 
 # Despoliation - No Federation vs. Federation
 war_name_format = {
@@ -1982,10 +3727,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 700
-			using_war_goal = {
-                type = wg_plunder
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_plunder
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_plunder_raid
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = no
 			}
@@ -2003,10 +3754,16 @@ war_name_format = {
 		factor = 0
 		modifier = {
 			add = 700
-			using_war_goal = {
-                type = wg_plunder
-                owner = attacker
-            }
+			OR = {
+				using_war_goal = {
+					type = wg_plunder
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_plunder_raid
+					owner = attacker
+				}
+			}
 			attacker = {
 				has_federation = yes
 			}
@@ -2017,3 +3774,3017 @@ war_name_format = {
 	}
 	format = "{[This.MainAttacker.GetAllianceName] {<despoliation_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
 }	# Stellar Federation War of Aggression against the Planetary Coalition
+
+
+###	WAR GOALS ADDED UP TO 4.6
+
+# Protection - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_end_threat
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_swarm
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_ae_subjugation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_psionics
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_assimilators
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_colossus
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_ae
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_synth_queen
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_crisis
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_vs_heir_khan
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_dyson_gun
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_renegade_containment
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_revenge_for_eaten_star
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_renegade_containment
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <protection_war_names>}}"
+}	# Terran - Planetary Coalition Preemptive Conflict
+
+# Despoliation - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_plunder
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_plunder_raid
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<despoliation_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Stellar Federation War of Aggression against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_plunder
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_plunder_raid
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<despoliation_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Stellar Federation War of Aggression against (Arkship name)
+
+### OTHER CLEANSING WARS
+
+# Other Cleansing - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_cleansing
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_cleansing_vs_fe
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+				NOT = { has_valid_civic = civic_fanatic_purifiers }
+				NOT = { has_valid_civic = civic_machine_terminator }
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<slaughter_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Terran Annihilation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_cleansing
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_cleansing_vs_fe
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+				NOT = { has_valid_civic = civic_fanatic_purifiers }
+				NOT = { has_valid_civic = civic_machine_terminator }
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<slaughter_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Annihilation of (Arkship name)
+
+# Other Cleansing - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_cleansing
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_cleansing_vs_fe
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+				NOT = { has_valid_civic = civic_fanatic_purifiers }
+				NOT = { has_valid_civic = civic_machine_terminator }
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<slaughter_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Stellar Federation Annihilation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_cleansing
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_cleansing_vs_fe
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+				NOT = { has_valid_civic = civic_fanatic_purifiers }
+				NOT = { has_valid_civic = civic_machine_terminator }
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<slaughter_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Stellar Federation Annihilation of (Arkship name)
+
+# Other Cleansing - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_cleansing
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_cleansing_vs_fe
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+				NOT = { has_valid_civic = civic_fanatic_purifiers }
+				NOT = { has_valid_civic = civic_machine_terminator }
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<slaughter_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Terran Annihilation of the Planetary Coalition
+
+### CLEANSING BLAZE WARS
+
+# Cleansing Blaze - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_blaze
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<blaze_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Terran Immolation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_blaze
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<blaze_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Immolation of (Arkship name)
+
+# Cleansing Blaze - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_blaze
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<blaze_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Stellar Federation Immolation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_blaze
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<blaze_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Stellar Federation Immolation of (Arkship name)
+
+# Cleansing Blaze - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_blaze
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<blaze_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Terran Immolation of the Planetary Coalition
+
+### ASSIMILATION WARS
+
+# Assimilation - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_assimilation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_assimilation_vs_fe
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<assimilation_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Terran Assimilation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_assimilation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_assimilation_vs_fe
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<assimilation_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Assimilation of (Arkship name)
+
+# Assimilation - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_assimilation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_assimilation_vs_fe
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<assimilation_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Stellar Federation Assimilation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_assimilation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_assimilation_vs_fe
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<assimilation_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Stellar Federation Assimilation of (Arkship name)
+
+# Assimilation - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_assimilation
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_assimilation_vs_fe
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<assimilation_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Terran Assimilation of the Planetary Coalition
+
+### HOSTILE TAKEOVER WARS
+
+# Hostile Takeover - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_hostile_takeover
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_hostile_takeover_imperium
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_conquest_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Terran Hostile Takeover of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_hostile_takeover
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_hostile_takeover_imperium
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_conquest_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Hostile Takeover of (Arkship name)
+
+# Hostile Takeover - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_hostile_takeover
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_hostile_takeover_imperium
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<corp_conquest_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Stellar Federation Hostile Takeover of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_hostile_takeover
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_hostile_takeover_imperium
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<corp_conquest_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Stellar Federation Hostile Takeover of (Arkship name)
+
+# Hostile Takeover - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_hostile_takeover
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_hostile_takeover_imperium
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_conquest_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Terran Hostile Takeover of the Planetary Coalition
+
+### EXPEL CORPORATION WARS
+
+# Expel Corporation - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_expel_corp
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_expel_corp_imperium
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <expel_corp_war_names>}}"
+}	# Terran - Man Embargo War
+
+# Expel Corporation - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_expel_corp
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_expel_corp_imperium
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <expel_corp_war_names>}}"
+}	# Stellar Federation - Man Embargo War
+
+# Expel Corporation - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_expel_corp
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_expel_corp_imperium
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <expel_corp_war_names>}}"
+}	# Terran - Planetary Coalition Embargo War
+
+### GALATRON WARS
+
+# Galatron
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_take_galatron
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_take_galatron_imperium
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_steal_galatron
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_steal_galatron_imperium
+					owner = attacker
+				}
+			}
+		}
+	}
+	format = "{<galatron_war_names>}"
+}	# War for the Galatron
+
+### COLOSSUS WARS
+
+# Colossus - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_colossus
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <colossus_war_names>}}"
+}	# Terran - Man Total War
+
+# Colossus - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_colossus
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <colossus_war_names>}}"
+}	# Stellar Federation - Man Total War
+
+# Colossus - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_colossus
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <colossus_war_names>}}"
+}	# Terran - Planetary Coalition Total War
+
+### EATEN STAR WARS
+
+# Eaten Star - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_revenge_for_eaten_star
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <eaten_star_war_names>}}"
+}	# Terran - Man Star-Eater War
+
+# Eaten Star - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_revenge_for_eaten_star
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <eaten_star_war_names>}}"
+}	# Stellar Federation - Man Star-Eater War
+
+# Eaten Star - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_revenge_for_eaten_star
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <eaten_star_war_names>}}"
+}	# Terran - Planetary Coalition Star-Eater War
+
+### EXISTENTIAL EXPULSION WARS
+
+# Existential Expulsion - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_wipe_them_out
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <wipe_them_out_war_names>}}"
+}	# Terran - Man Doomsday War
+
+# Existential Expulsion - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_wipe_them_out
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <wipe_them_out_war_names>}}"
+}	# Stellar Federation - Man Doomsday War
+
+# Existential Expulsion - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_wipe_them_out
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <wipe_them_out_war_names>}}"
+}	# Terran - Planetary Coalition Doomsday War
+
+### IMPOSED INCLUSION WARS
+
+# Imposed Inclusion - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_bring_into_the_fold
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_bring_into_the_fold_corporate
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<inclusion_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Terran Imposed Inclusion of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_bring_into_the_fold
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_bring_into_the_fold_corporate
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<inclusion_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Imposed Inclusion of (Arkship name)
+
+# Imposed Inclusion - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_bring_into_the_fold
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_bring_into_the_fold_corporate
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<inclusion_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Stellar Federation Imposed Inclusion of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_bring_into_the_fold
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_bring_into_the_fold_corporate
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<inclusion_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Stellar Federation Imposed Inclusion of (Arkship name)
+
+# Imposed Inclusion - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_bring_into_the_fold
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_bring_into_the_fold_corporate
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<inclusion_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Terran Imposed Inclusion of the Planetary Coalition
+
+### HEGEMONY WARS
+
+# Hegemony - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_hegemon
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <hegemony_war_names>}}"
+}	# Terran - Man Hegemony War
+
+# Hegemony - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_hegemon
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <hegemony_war_names>}}"
+}	# Stellar Federation - Man Hegemony War
+
+# Hegemony - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_hegemon
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <hegemony_war_names>}}"
+}	# Terran - Planetary Coalition Hegemony War
+
+### LEAVE HEGEMONY WARS
+
+# Leave Hegemony
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_leave_hegemony
+				owner = attacker
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<secession_war_names>}}"
+}	# Terran War of Secession
+
+### ALLEGIANCE WARS
+
+# Allegiance - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_allegiance
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <allegiance_war_names>}}"
+}	# Terran - Man War of Allegiance
+
+# Allegiance - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_allegiance
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <allegiance_war_names>}}"
+}	# Stellar Federation - Man War of Allegiance
+
+# Allegiance - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_allegiance
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <allegiance_war_names>}}"
+}	# Terran - Planetary Coalition War of Allegiance
+
+### COUNTERATTACK WARS
+
+# Counterattack - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_counterattack
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<counterattack_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Terran Counteroffensive against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_counterattack
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<counterattack_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Terran Counteroffensive against (Arkship name)
+
+# Counterattack - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_counterattack
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<counterattack_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Stellar Federation Counteroffensive against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_counterattack
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<counterattack_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Stellar Federation Counteroffensive against (Arkship name)
+
+# Counterattack - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_counterattack
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<counterattack_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Terran Counteroffensive against the Planetary Coalition
+
+### PAYBACK WARS
+
+# Payback - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_payback_wipe_them_out
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_force_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_stop_atrocities
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <payback_war_names>}}"
+}	# Terran - Man War of Vengeance
+
+# Payback - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_payback_wipe_them_out
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_force_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_stop_atrocities
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <payback_war_names>}}"
+}	# Stellar Federation - Man War of Vengeance
+
+# Payback - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_payback_wipe_them_out
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_force_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_tribute
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_megacorp_subjugate
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_payback_stop_atrocities
+					owner = attacker
+				}
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <payback_war_names>}}"
+}	# Terran - Planetary Coalition War of Vengeance
+
+### PAYBACK MSI WARS
+
+# Payback MSI - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_payback_msi
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<payback_msi_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Terran Asset Recovery Campaign against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_payback_msi
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<payback_msi_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Terran Asset Recovery Campaign against (Arkship name)
+
+# Payback MSI - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_payback_msi
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<payback_msi_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Stellar Federation Asset Recovery Campaign against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_payback_msi
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<payback_msi_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Stellar Federation Asset Recovery Campaign against (Arkship name)
+
+# Payback MSI - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_payback_msi
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<payback_msi_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Terran Asset Recovery Campaign against the Planetary Coalition
+
+### BAD FIRST CONTACT WARS
+
+# Bad First Contact - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_fotd_really_bad_contact
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <bad_contact_war_names>}}"
+}	# Terran - Man First Contact War
+
+# Bad First Contact - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_fotd_really_bad_contact
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <bad_contact_war_names>}}"
+}	# Stellar Federation - Man First Contact War
+
+# Bad First Contact - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_fotd_really_bad_contact
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <bad_contact_war_names>}}"
+}	# Terran - Planetary Coalition First Contact War
+
+### AWAKENED EMPIRE TOTAL WAR WARS
+
+# Awakened Empire Total War - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_ae_total_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<slaughter_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Terran Annihilation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_ae_total_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<slaughter_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Annihilation of (Arkship name)
+
+# Awakened Empire Total War - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_ae_total_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<slaughter_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Stellar Federation Annihilation of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_ae_total_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<slaughter_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Stellar Federation Annihilation of (Arkship name)
+
+# Awakened Empire Total War - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_ae_total_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<slaughter_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Terran Annihilation of the Planetary Coalition
+
+### AWAKENED EMPIRE ENTERTAINMENT WARS
+
+# Awakened Empire Entertainment - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_ae_entertainment
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<entertainment_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Terran Blood Sport against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_ae_entertainment
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<entertainment_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Terran Blood Sport against (Arkship name)
+
+# Awakened Empire Entertainment - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_ae_entertainment
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<entertainment_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Stellar Federation Blood Sport against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_ae_entertainment
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<entertainment_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Stellar Federation Blood Sport against (Arkship name)
+
+# Awakened Empire Entertainment - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_ae_entertainment
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<entertainment_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Terran Blood Sport against the Planetary Coalition
+
+### IMPERIAL CRUSADE WARS
+
+# Imperial Crusade - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_imperial_crusade
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<imperial_crusade_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Terran Imperial Crusade against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_imperial_crusade
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<imperial_crusade_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Terran Imperial Crusade against (Arkship name)
+
+# Imperial Crusade - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_imperial_crusade
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<imperial_crusade_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Stellar Federation Imperial Crusade against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_imperial_crusade
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<imperial_crusade_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Stellar Federation Imperial Crusade against (Arkship name)
+
+# Imperial Crusade - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_imperial_crusade
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<imperial_crusade_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Terran Imperial Crusade against the Planetary Coalition
+
+### IMPERIAL REBUKE WARS
+
+# Imperial Rebuke - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_imperial_rebuke
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<imperial_rebuke_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Terran Imperial Rebuke against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_imperial_rebuke
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<imperial_rebuke_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Terran Imperial Rebuke against (Arkship name)
+
+# Imperial Rebuke - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_imperial_rebuke
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<imperial_rebuke_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Stellar Federation Imperial Rebuke against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_imperial_rebuke
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<imperial_rebuke_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Stellar Federation Imperial Rebuke against (Arkship name)
+
+# Imperial Rebuke - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_imperial_rebuke
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<imperial_rebuke_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Terran Imperial Rebuke against the Planetary Coalition
+
+### COUNCIL SEAT WARS
+
+# Council Seat - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_seize_council_seat
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <council_seat_war_names>}}"
+}	# Terran - Man Council Seat War
+
+# Council Seat - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_seize_council_seat
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <council_seat_war_names>}}"
+}	# Stellar Federation - Man Council Seat War
+
+# Council Seat - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_seize_council_seat
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <council_seat_war_names>}}"
+}	# Terran - Planetary Coalition Council Seat War
+
+### RESTORE THE COMMUNITY WARS
+
+# Restore the Community
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_restore_the_community
+				owner = attacker
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<restore_community_war_names>}}"
+}	# Terran Anti-Imperial War
+
+### PROXY WARS
+
+# Proxy - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_proxy_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <proxy_war_names>}}"
+}	# Terran - Man Shadow War
+
+# Proxy - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_proxy_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <proxy_war_names>}}"
+}	# Stellar Federation - Man Shadow War
+
+# Proxy - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_proxy_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <proxy_war_names>}}"
+}	# Terran - Planetary Coalition Shadow War
+
+### PSIONIC WARS
+
+# Psionic - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_psionic_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <psionic_war_names>}}"
+}	# Terran - Man Psionic War
+
+# Psionic - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_psionic_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <psionic_war_names>}}"
+}	# Stellar Federation - Man Psionic War
+
+# Psionic - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_psionic_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <psionic_war_names>}}"
+}	# Terran - Planetary Coalition Psionic War
+
+### DEVOURING WARS
+
+# Devouring - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_devour_total_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <devour_war_names>}}"
+}	# Terran - Man Devouring War
+
+# Devouring - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_devour_total_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <devour_war_names>}}"
+}	# Stellar Federation - Man Devouring War
+
+# Devouring - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_devour_total_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <devour_war_names>}}"
+}	# Terran - Planetary Coalition Devouring War
+
+### END OF THE CYCLE WARS
+
+# End of the Cycle - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_eotc_total_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <eotc_war_names>}}"
+}	# Terran - Man Final War
+
+# End of the Cycle - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_eotc_total_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <eotc_war_names>}}"
+}	# Stellar Federation - Man Final War
+
+# End of the Cycle - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_eotc_total_war
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <eotc_war_names>}}"
+}	# Terran - Planetary Coalition Final War
+
+### AGAINST THE END OF THE CYCLE WARS
+
+# Against the End of the Cycle - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_total_war_against_eotc
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <against_eotc_war_names>}}"
+}	# Terran - Man Cycle-Breakers' War
+
+# Against the End of the Cycle - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_total_war_against_eotc
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <against_eotc_war_names>}}"
+}	# Stellar Federation - Man Cycle-Breakers' War
+
+# Against the End of the Cycle - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_total_war_against_eotc
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <against_eotc_war_names>}}"
+}	# Terran - Planetary Coalition Cycle-Breakers' War
+
+### IDEOLOGICAL WARS
+
+# Ideological
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_impose_ideology
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_ideological_subjugation
+					owner = attacker
+				}
+			}
+			attacker = {
+				exists = ideology
+			}
+		}
+	}
+	format = "{TWO_NAMES_FORMAT {[This.MainAttacker.Ideology.GetName] <impose_ideology_war_names>}}"
+}	# (Ideology name) Doctrinal War
+
+### NOMADIC RAID WARS
+
+# Nomadic Raid - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_nomad_raid
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<nomad_raid_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Terran Nomadic Raid against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_nomad_raid
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<nomad_raid_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Terran Nomadic Raid against (Arkship name)
+
+# Nomadic Raid - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_nomad_raid
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<nomad_raid_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Stellar Federation Nomadic Raid against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_nomad_raid
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<nomad_raid_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Stellar Federation Nomadic Raid against (Arkship name)
+
+# Nomadic Raid - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_nomad_raid
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<nomad_raid_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Terran Nomadic Raid against the Planetary Coalition
+
+### RAIDING CONTRACT WARS
+
+# Raiding Contract - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_raid_contract
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<raid_contract_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Terran Contract Raid against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_raid_contract
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<raid_contract_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Terran Contract Raid against (Arkship name)
+
+# Raiding Contract - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_raid_contract
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<raid_contract_war_names> {<against_wnv> {[This.MainDefender.GetCapitalSystemNameOrRandom]}}}}"
+}	# Stellar Federation Contract Raid against Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_raid_contract
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<raid_contract_war_names> {<against_wnv> {[This.MainDefender.GetCapitalPlanetNameOrRandom]}}}}"
+}	# Stellar Federation Contract Raid against (Arkship name)
+
+# Raiding Contract - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_raid_contract
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<raid_contract_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Terran Contract Raid against the Planetary Coalition
+
+### EXPEL NOMADS WARS
+
+# Expel Nomads - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_expel_nomads
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <expel_nomads_war_names>}}"
+}	# Terran - Man War of Demarcation
+
+# Expel Nomads - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_expel_nomads
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <expel_nomads_war_names>}}"
+}	# Stellar Federation - Man War of Demarcation
+
+# Expel Nomads - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_expel_nomads
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <expel_nomads_war_names>}}"
+}	# Terran - Planetary Coalition War of Demarcation
+
+### CALL OF THE SATRAPIES WARS
+
+# Call of the Satrapies - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_heirs_call_of_the_satrapies
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<satrapies_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Terran Satrapization of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_heirs_call_of_the_satrapies
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<satrapies_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Terran Satrapization of (Arkship name)
+
+# Call of the Satrapies - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_heirs_call_of_the_satrapies
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<satrapies_war_names> [This.MainDefender.GetCapitalSystemNameOrRandom]}}}"
+}	# Stellar Federation Satrapization of Deneb
+
+# As above, but against nomads
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_heirs_call_of_the_satrapies
+				owner = attacker
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+				exists = capital_scope
+				is_nomadic = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<satrapies_war_names> [This.MainDefender.GetCapitalPlanetNameOrRandom]}}}"
+}	# Stellar Federation Satrapization of (Arkship name)
+
+# Call of the Satrapies - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+				type = wg_heirs_call_of_the_satrapies
+				owner = attacker
+			}
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<satrapies_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Terran Satrapization of the Planetary Coalition

@@ -1,7 +1,7 @@
-version="3.0"
+version="3.1"
 tags={
 	"Species"
 }
 name="War Name Variety 2: Electric Boogaloo"
-supported_version="3.12.*"
+supported_version="4.6.*"
 remote_file_id="3223895661"
