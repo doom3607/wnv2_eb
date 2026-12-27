@@ -1,5 +1,5 @@
 War Name Variety (The Invasion Begins - and continues???)
-by ArcaneData, continued by IRDP
+by ArcaneData, continued by IRDP, then doom3607 (ft. Claude)
 
 Known Issues:
 	> Names based on empire leader have a space between then name and the apostrophe-s - A quirk of the way they've been made to work, I can't think of a way around it at the moment, and it doesn't look bad enough to be a major concern.
