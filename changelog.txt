@@ -1,0 +1,83 @@
+War Name Variety (The Invasion Begins - and continues???)
+by ArcaneData, continued by IRDP
+
+Known Issues:
+	> Names based on empire leader have a space between then name and the apostrophe-s - A quirk of the way they've been made to work, I can't think of a way around it at the moment, and it doesn't look bad enough to be a major concern.
+	> In the event an empire has a custom-made adjective in empire creation, any war name that includes that adjective is doubled. I do not know why this happens.
+	> Wars against federations have the first word in the federation's name repeated at the end. Also no idea why this happens.
+	> Localisation in other languages just... *Don't want to work*, apparently.
+
+Version 3.0.2:
+	* Updated for 3.12.*.
+
+Version 3.0.1:
+	* Minor changes in file organisation.
+
+Version 3.0:
+	* Made compatible with 3.11.3;
+	* Rewrote name part lists to be localisation-dependent - *probably* unnecessary, but it's what I'm used to and generally makes translations easier;
+	* Updated name formats to be up to date so they actually work;
+	* Minor bugfixes and corrections;
+	* New - Wars named after the empire's leader for militarist empires, with 8 new formats added;
+	* New - Name formats for plunder wars (Barbaric Despoilers), with 3 new formats added.
+
+------------------- IRDP FROM HEREON -----------------
+
+(ArcaneData's Old)Plans:
+	.wars named after leaders (like the Conquests of Mehmed)
+	.succession wars
+	.numbered wars (like the the second gallic war)
+	.names based on size (small ones called stand-off or clash)
+	.peasant's war, slave wars, uprisings
+	.names based on number of participants (war of the triple alliance, war of three kingdoms)
+	.check species wars are working properly
+	.wars based on wargoals (eg territorial dispute, annexation war)
+		found this, could work:
+			war_demand_counter = {
+					type = ceded_or_liberated
+					value < 1
+				}
+	.cytherian aggression, cytherian slaughter of the terrans (thanks gundamphoenix)
+	.wars based on tech (laser war)
+	.makes translations easier by putting prepositions at top of file
+
+version 2.0:
+	.updated version number
+	.integrated 2.0's name changes with mod changes
+	.fix a vanilla war name bug
+	
+version 1.6.0:
+	.updated version number
+	
+version 1.5.1:
+	.made compatible with Government Variety Pack and PalmettoJedi4's government mod
+	
+version 1.5.0 (second update):
+	.fixed bug with religious government types
+	
+version 1.5.0:
+	.updated version number
+	
+version 1.41:
+	.complete rewrite
+	.new 'massive wars'
+		.unique names like 'Grand Galactic War' or 'Galactic Invasion'
+	.removed some of the weaker-sounding federation wars
+	.removed generic war names - eg, war of two federations
+	.added one-sided war names, for when an independent empire declares war on a federation
+	.various changes to make war names better sounding, more logical
+	.added various new words to lists
+	.names for wars with robots
+	.names for wars involving fallen empires
+	.religious war names!
+		.thanks to herbie.dorman for crusades, spirit wars, and holy wars
+		.thanks to kj_tootsiepop for gods war
+	
+	
+version 1.4.1:
+	.lots of minor string changes
+	.added names for wars between the same species
+	.added names for wars between a species and subspecies
+	
+version 1.4.1 (First Release):
+	.added much more variety to war names

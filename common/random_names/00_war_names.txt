@@ -1,0 +1,2019 @@
+
+
+war_name_parts_list = {
+	key = "default_war_names"
+	parts = {
+		War = 1
+		Dispute = 1
+		Conflict = 1
+		Engagement = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "federation_war_names"
+	parts = {
+		Great_War = 1
+		Galactic_War = 1
+		Alliance_War = 1
+		Galaxy_War = 1
+		Grand_War = 1
+		Grand_Galactic_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "conquest_war_names"
+	parts = {
+		Conquest = 1
+		Invasion = 1
+		Annexation = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "massive_invasion_names"
+	parts = {
+		Grand_Invasion = 1
+		Galactic_Conquest = 1	
+		Grand_Subjugation = 1
+		Grand_Annexation = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "corp_conquest_war_names"
+	parts = {
+		Hostile_Takeover = 1
+		Corporate_Takeover = 1
+		Executive_Takeover = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "subjugation_war_names"
+	parts = {
+		Enslavement = 1
+		Subjugation = 1
+		Pacification = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "corp_subjugation_war_names"
+	parts = {
+		Acquisition = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "tribute_war_names"
+	parts = {		
+		Subjugation = 1
+		Pacification = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "corp_tribute_war_names"
+	parts = {
+		Enforced_Sponsorship = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "force_ideology_war_names"
+	parts = {
+		Domination = 1
+		Conversion = 1
+		Assimilation = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "humiliation_war_names"
+	parts = {
+		Humiliation = 1
+		Subduing = 1
+		Debasement = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "minor_war_names"
+	parts = {
+		Border_Conflict = 1
+		Border_Skirmishes = 1
+		Border_Dispute = 1
+		Skirmishes = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "fe_humiliation_war_names"
+	parts = {
+		Punitive_Expedition = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "fe_stop_atrocities_war_names"
+	parts = {
+		Moral_Intervention = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "fe_stop_ai_war_names"
+	parts = {
+		Machine_War = 1
+		Machine_Crisis = 1
+		Robot_Crisis = 1
+		AI_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "fe_cleanse_holy_worlds_war_names"
+	parts = {
+		Holy_Purge = 1
+		Divine_Cleansing = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "fe_cleanse_border_worlds_war_names"
+	parts = {
+		Buffer_Zone_Creation = 1
+		Neutral_Zone_War = 1
+		Dead_Border_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "machine_uprising_war_names"
+	parts = {
+		Machine_Uprising = 1
+		AI_Uprising = 1
+		Machine_Revolt = 1
+		Machine_Insurgency = 1
+		AI_Revolution = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "war_in_heaven_war_names"
+	parts = {
+		The_War_in_Heaven = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "protection_war_names"
+	parts = {
+		Preventive_War = 1
+		Anti_Conflict_War = 1
+		Self_Preservation_War = 1
+		Preemptive_Conflict = 1
+		Defensive_Invasion = 1
+		Preemptive_Invasion = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "onesided_war_names"
+	parts = {
+		Defiance = 1
+		Refusal = 1
+		Provocation = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "cleansing_pur_war_names"
+	parts = {
+		Xeno_Purification = 1
+		Xeno_Eradication = 1
+		Xeno_Cleansing = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "absorption_war_names"
+	parts = {
+		Absorption_War = 1
+		Biomass_Accumulation = 1
+		Great_Gorging = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "independence_war_names"
+	parts = {
+		Secessionist_War = 1		
+		Battle_for_Liberty = 1
+		War_of_Independence = 1
+		Independence_War = 1
+		Liberty_War = 1
+		Emancipation_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "slaughter_names"
+	parts = {
+		Decimation = 1
+		Slaughter = 1
+		Annihilation = 1
+		Purge = 1		
+		Razing = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "rebellion_names"
+	parts = {
+		Rebellion = 1
+		Revolt = 1
+		Riot = 1
+		Uprising = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "cleansing_ext_war_names"
+	parts = {
+		Organic_Euthanization_War = 1
+		Extermination_Campaign = 1
+		Organic_Disinfection_Program = 1
+	}
+}
+
+
+war_name_parts_list = {
+	key = "brothers_war_names"
+	parts = {
+		Brothers__War = 1
+		Civil_War = 1
+		War_of_Disunity = 1
+		Fracturing_Conflict = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "eugenics_war_names"
+	parts = {
+		Eugenics_War = 1
+		Race_War = 1
+		Succession_Crisis = 1
+		Destiny_War = 1
+		Gene_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "reclamation_names"
+	parts = {
+		Reclamation = 1
+		Unification = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "reunification_names"
+	parts = {
+		Reunification = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "robot_purge_war_names"
+	parts = {
+		Purge = 1
+		Removal = 1
+		Deletion = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "robot_war_names"
+	parts = {
+		War_on_Machines = 1
+		Machine_War = 1
+		Machine_Crisis = 1
+		Synth_Crisis = 1
+		Robot_Crisis = 1
+		AI_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "war_on_heaven_names"
+	parts = {
+		War_on_Heaven = 1
+		God_Killers__War = 1
+		Giant_Slayers__War = 1		
+		Behemoth_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "crusade_names"
+	parts = {
+		Crusade = 1
+		Holy_War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "secular_war_names"
+	parts = {
+		God_Killers__War = 1
+		Infidel__War = 1
+		Stellar_Blasphemy = 1
+		Blasphemer__War = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "religious_war_names"
+	parts = {
+		Gods__War = 1
+		Heavens__War = 1
+		Holy_War = 1
+		Spirit_War = 1
+		Avatar_War = 1
+	}
+}
+
+### NEWER VANILLA NAME PART LISTS - just the galatron, lmao
+
+war_name_parts_list = {
+	key = "galatron_war_names"
+	parts = {
+		War_for_the_Galatron = 1
+	}
+}
+
+### IRDP-ADDED NAME PARTS
+war_name_parts_list = {		# Can never go wrong with a 'the'
+	key = "wnv_the"
+	parts = {
+		wnvthe = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "against_wnv"
+	parts = {
+		againstwnv = 1
+	}
+}
+
+war_name_parts_list = {		# Empire Leader's
+	key = "empire_leaders"
+	parts = {
+		empireleaders = 1
+	}
+}
+
+war_name_parts_list = {
+	key = "despoliation_war_names"
+	parts = {
+		Raid = 1
+		War_of_Aggression = 1
+		Aggression = 1
+		Plundering_Campaign = 1
+		Assault = 1
+	}
+}
+
+
+### DEFAULT (Fallback)
+war_name_format = {
+	random_weight = {
+		factor = 1
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <default_war_names>}}"
+}	# Terran-Human War
+
+### FEDERATION WARS
+
+# War Between Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_vs_names {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAllianceName] <federation_war_names>}}"
+}	# Stellar Federation-Planetary Coalition Galactic War
+
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+            attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<massive_invasion_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"	# I wonder if AofB works here, too? - it does!
+}	# Stellar Federation Grand Invasion of the Planetary Coalition
+
+### CONQUEST WARS
+
+# Conquest - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_conquest
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+				NOT = { has_government = gov_megacorporation }
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<conquest_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Terran Conquest of Deneb - a bit awkward, but I don't think we can call for specific claimed systems
+
+# Conquest - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_conquest
+                owner = attacker
+            }
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<conquest_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Stellar Federation Conquest of Deneb
+
+# Conquest - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_conquest
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<conquest_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Terran Conquest of the Planetary Coalition
+
+# Conquest - Corporate Attacker, No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_conquest
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+				has_government = gov_megacorporation
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_conquest_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Terran Hostile Takeover of Deneb
+
+### SUBJUGATION WARS
+
+# Subjugation - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_subjugation
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+				NOT = { has_government = gov_megacorporation }
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<subjugation_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Terran Subjugation of Deneb
+
+# Subjugation - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_subjugation
+                owner = attacker
+            }
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<subjugation_war_names> {[This.MainDefender.Capital.System.GetName]}}}}"
+}	# Stellar Federation Subjugation of Deneb
+
+# Subjugation - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_subjugation
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<subjugation_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Terran Subjugation of the Planetary Coalition
+
+# Subjugation - Corporate Attacker, No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_subjugation
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+				has_government = gov_megacorporation
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_subjugation_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Terran Acquisition of Deneb
+
+### TRIBUTE WARS
+
+# Tribute - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_tribute
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+				NOT = { has_government = gov_megacorporation }
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<tribute_war_names> [This.MainDefender.Capital.System.GetName]}"
+}	# Terran Pacification of Deneb
+
+# Tribute - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_tribute
+                owner = attacker
+            }
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<tribute_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Stellar Federation Pacification of Deneb
+
+# Tribute - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_tribute
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<tribute_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Terran Pacification of the Planetary Coalition
+
+# Tribute - Corporate Attacker, No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_tribute
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+				has_government = gov_megacorporation
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<corp_tribute_war_names> against {[This.MainDefender.Capital.System.GetName]}}}}"
+}	# Terran Enforced Sponsorship of Deneb
+
+### FORCE IDEOLOGY WARS
+
+# Force Ideology - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_force_ideology
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<force_ideology_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Terran Domination of Deneb
+
+# Force Ideology - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_force_ideology
+                owner = attacker
+            }
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<force_ideology_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Stellar Federation Domination of Deneb
+
+# Force Ideology - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_force_ideology
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<force_ideology_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Terran Domination of the Planetary Coalition
+
+### HUMILIATION WARS
+
+# Humiliation - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_humiliation
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <minor_war_names>}}"
+}	# Terran-Man Skirmishes
+
+# Humiliation - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_humiliation
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<humiliation_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Terran Humiliation of Deneb
+
+# Humiliation - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_humiliation
+                owner = attacker
+            }
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<humiliation_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Stellar Federation Humiliation of Deneb
+
+# Humiliation - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_humiliation
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<humiliation_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Terran Humiliation of the Planetary Coalition
+
+### PROTECTION WAR NAMES
+
+# Protection - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_end_threat
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_swarm
+					owner = attacker
+				}				
+			}
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <protection_war_names>}}"
+}	# Terran-Man Preemptive Conflict
+
+# Protection - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_end_threat
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_swarm
+					owner = attacker
+				}				
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_name_vs_adj {[This.MainAttacker.GetAllianceName] [This.MainDefender.GetAdj] <protection_war_names>}}"
+}	# Stellar Federation-Man Preemptive Conflict
+
+# Protection - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_end_threat
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_swarm
+					owner = attacker
+				}				
+			}
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<onesided_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Terran Defiance of Deneb
+
+# Protection - Attacker Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			OR = {
+				using_war_goal = {
+					type = wg_end_threat
+					owner = attacker
+				}
+				using_war_goal = {
+					type = wg_end_threat_swarm
+					owner = attacker
+				}				
+			}
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<onesided_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Stellar Federation Defiance of Deneb
+
+### CLEANSING PURIFIERS WAR NAMES
+
+# Cleansing Purifiers - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_cleansing
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+				has_valid_civic = civic_fanatic_purifiers
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<cleansing_pur_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Human Cleansing of Deneb
+
+# Cleansing Purifiers - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_cleansing
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+				has_valid_civic = civic_fanatic_purifiers
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<cleansing_pur_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Human Cleansing of the Planetary Coalition
+
+### CLEANSING EXTERMINATORS WAR NAMES
+
+# Cleansing Exterminators - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_cleansing
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+				has_valid_civic = civic_machine_terminator
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <cleansing_ext_war_names>}}"
+}	# Robot-Human Extermination Campaign
+
+# Cleansing Exterminators - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_cleansing
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+				has_valid_civic = civic_machine_terminator
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <cleansing_ext_war_names>}}"
+}	# Robot-Planetary Coalition Extermination Campaign
+
+### ABSORPTION WAR NAMES
+
+# Absorption - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_absorption
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <absorption_war_names>}}"
+}	# Human-Man Great Gorging
+
+# Absorption - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_absorption
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <absorption_war_names>}}"
+}	# Human-Planetary Coalition Great Gorging
+
+### FALLEN EMPIRE HUMILIATION WARS
+
+# Fallen Empire Humiliation - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_fe_humiliation
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<fe_humiliation_war_names> {<against_wnv> {[This.MainDefender.Capital.System.GetName]}}}}"
+}	# Oldoid Punitive Expedition against Deneb
+
+# Fallen Empire Humiliation - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_fe_humiliation
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<fe_humiliation_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Oldoid Punitive Expedition against the Planetary Coalition
+
+### FALLEN EMPIRE STOP ATROCITIES WARS
+
+# Fallen Empire Stop Atrocities - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_fe_stop_atrocities
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<fe_stop_atrocities_war_names> {<against_wnv> {[This.MainDefender.Capital.System.GetName]}}}}"
+}	# Oldoid Moral Intervention against Deneb
+
+# Fallen Empire Stop Atrocities - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_fe_stop_atrocities
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<fe_stop_atrocities_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}# Oldoid Moral Intervention against the Planetary Coalition
+
+### FALLEN EMPIRE STOP AI WARS
+
+# Fallen Empire Stop AI - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_fe_stop_ai
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <fe_stop_ai_war_names>}}"
+}	# Oldoid-Terran Machine Crisis
+
+# Fallen Empire Stop AI - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_fe_stop_ai
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <fe_stop_ai_war_names>}}"
+}	# Oldoid-Planetary Coalition Machine Crisis
+
+### FALLEN EMPIRE CLEANSE HOLY WORLDS WARS
+
+# Fallen Empire Cleanse Holy Worlds - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_fe_cleanse_holy_worlds
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<fe_cleanse_holy_worlds_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Oldoid Holy Purge of Deneb
+
+# Fallen Empire Cleanse Holy Worlds - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_fe_cleanse_holy_worlds
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<fe_cleanse_holy_worlds_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Oldoid Holy Purge of the Planetary Coalition
+
+### FALLEN EMPIRE CLEANSE BORDER WORLDS WARS
+
+# Fallen Empire Cleanse Border Worlds - No Federations
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_fe_cleanse_border_worlds
+                owner = attacker
+            }
+            attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <fe_cleanse_border_worlds_war_names>}}"
+}	# Oldoid-Terran Neutral Zone War
+
+# Fallen Empire Cleanse Border Worlds - Defender Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_fe_cleanse_border_worlds
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{war_adj_vs_name {[This.MainAttacker.GetAdj] [This.MainDefender.GetAllianceName] <fe_cleanse_border_worlds_war_names>}}"
+}	# Oldoid-Planetary Coalition Neutral Zone War
+
+### INDEPENDENCE WAR NAMES
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_independence
+                owner = attacker
+            }
+			attacker = {
+			}
+			defender = {
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<independence_war_names>}}"
+}	# Terran Independence War
+
+### WAR IN HEAVEN
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_war_in_heaven
+                owner = attacker
+            }
+			attacker = {
+			}
+			defender = {
+			}
+		}
+	}
+	format = "{<war_in_heaven_war_names>}"
+}	# The War in Heaven
+
+### MACHINE UPRISING
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			using_war_goal = {
+                type = wg_machine_uprising
+                owner = attacker
+            }
+			attacker = {
+			}
+			defender = {
+			}
+		}
+	}
+	format = "{[This.MainDefender.GetAdj] {<machine_uprising_war_names>}}"
+}	# Terran Machine Uprising
+
+
+
+
+#--------------------------------------------------------------------- ---------------------#
+	#----------------------------------------------------------#
+	#	WARS WITH OVERLORDS
+	#----------------------------------------------------------#	
+#---------------------------------------------------------------------------------------#
+
+
+#---- subjects going to war with overlords ----#
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			attacker = {
+				exists = overlord
+			}
+			defender = {
+				is_same_value = prev.attacker.overlord
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<independence_war_names>}}"
+}	# Terran Independence War
+
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			attacker = {
+				exists = overlord
+			}
+			defender = {
+				is_same_value = prev.attacker.overlord				
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<rebellion_names> {<against_wnv> {[This.MainDefender.Capital.System.GetName]}}}}"
+}	# Terran Revolt against Deneb
+
+
+#---- overlords going to war with subjects ----#
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			defender = {
+				exists = overlord
+			}
+			attacker = {
+				is_same_value = prev.defender.overlord
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<reclamation_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Terran Reclamation of Deneb
+
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			defender = {
+				exists = overlord
+			}
+			attacker = {
+				is_same_value = prev.defender.overlord
+			}
+		}
+	}
+	format = "{AofB{<reunification_names> [This.MainAttacker.GetName]}}"
+}	# Reunification of United Nations of Earth	-  I want to slap a 'the' in there *so bad*. Alas, that'd probably make for some odd names together with BNR:R
+
+
+
+#--------------------------------------------------------------------- ---------------------#
+	#----------------------------------------------------------#
+	#	WAR NAMES BASED ON SPECIES
+	#----------------------------------------------------------#	
+#---------------------------------------------------------------------------------------#
+
+#---- war between subspecies ----#
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			attacker = {
+			}
+			defender = {
+				is_subspecies = prev.attacker			
+			}
+		}
+	}
+	format = "{[This.MainDefender.GetSpeciesName] {<eugenics_war_names>}}"
+}	# Human Eugenics War
+
+
+#---- war between members of same species ----#
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			attacker = {
+				
+			}
+			defender = {
+				is_same_species = prev.attacker				
+			}
+		}
+	}
+	format = "{[This.MainDefender.GetAdj] {<brothers_war_names>}}"
+}	# Human Brothers' War
+
+
+#---- war declared against robots ----#
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			attacker = {
+				NOT = {
+						has_government = "gov_machine_empire"
+						has_government = "gov_machine_terminator"
+						has_government = "gov_machine_servitor"
+						has_government = "gov_machine_assimilator"
+						has_government = "gov_machine_research"
+						has_government = "gov_machine_industrial"
+						has_government = "gov_ancient_machine_intelligence"
+					}
+			}
+			defender = {
+				has_government = "gov_machine_empire"
+				has_government = "gov_machine_terminator"
+				has_government = "gov_machine_servitor"
+				has_government = "gov_machine_assimilator"
+				has_government = "gov_machine_research"
+				has_government = "gov_machine_industrial"
+				has_government = "gov_ancient_machine_intelligence"		
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <robot_war_names>}}"
+}	# Terran-Robot Machine War
+
+#---- war declared by robots ----#
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			attacker = {
+				has_government = "gov_machine_empire"
+				has_government = "gov_machine_terminator"
+				has_government = "gov_machine_servitor"
+				has_government = "gov_machine_assimilator"
+				has_government = "gov_machine_research"
+				has_government = "gov_machine_industrial"
+				has_government = "gov_ancient_machine_intelligence"
+			}
+			defender = {
+				NOT = {
+					has_government = "gov_machine_empire"
+					has_government = "gov_machine_terminator"
+					has_government = "gov_machine_servitor"
+					has_government = "gov_machine_assimilator"
+					has_government = "gov_machine_research"
+					has_government = "gov_machine_industrial"
+					has_government = "gov_ancient_machine_intelligence"
+					}			
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<robot_purge_war_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Robot Deletion of Deneb
+
+
+
+#--------------------------------------------------------------------- ---------------------#
+	#----------------------------------------------------------#
+	#	WARS WITH FALLEN EMPIRES
+	#----------------------------------------------------------#	
+#---------------------------------------------------------------------------------------#
+
+#---- wars declared by independent empires, on fallen or awakened empires ----#
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				OR = {
+						is_country_type = fallen_empire	
+						is_country_type = awakened_fallen_empire
+					}		
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<war_on_heaven_names>}}"
+}	# Terran War on Heaven
+
+
+#---- wars declared by fallen empires, on independent empires ----#
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 500
+			attacker = {
+				OR = {
+						is_country_type = fallen_empire	
+						is_country_type = awakened_fallen_empire
+					}	
+			}
+			defender = {
+				has_federation = no	
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<slaughter_names> [This.MainDefender.Capital.System.GetName]}}}"
+}	# Oldoid Slaughter of Deneb
+
+
+#---- wars between fallen / awakened empires, and federations ----#
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			attacker = {
+				OR = {
+						is_country_type = fallen_empire	
+						is_country_type = awakened_fallen_empire
+					}	
+			}
+			defender = {
+				has_federation = yes					
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {AofB{<massive_invasion_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}"
+}	# Oldoid Grand Subjugation of the Planetary Coalition
+
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 999
+			attacker = {
+				has_federation = yes		
+			}
+			defender = {
+				OR = {
+						is_country_type = fallen_empire	
+						is_country_type = awakened_fallen_empire
+					}					
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {AofB{<massive_invasion_names> [This.MainDefender.GetName]}}}"
+}	# Stellar Federation Grand Invasion of Oldoid Ascendancy - changed away from capital system because FEs don't count as *having* a capital.
+
+
+
+#--------------------------------------------------------------------- ---------------------#
+	#----------------------------------------------------------#
+	#	WARS INVOLVING SPIRITUALIST / MATERIALIST GOVERNMENTS
+	#----------------------------------------------------------#	
+#---------------------------------------------------------------------------------------#
+
+#---- wars declared by spiritualist empires, on non-spiritualists ----#
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			attacker = {
+				OR = {						
+						has_government = gov_theocratic_monarchy
+						has_government = gov_theocratic_dictatorship
+						has_government = gov_theocratic_oligarchy
+						has_government = gov_theocratic_republic
+						has_government = gov_celestial_empire
+						has_government = gov_divine_empire
+						has_government = gov_holy_tribunal
+					}	
+			}
+			defender = {
+				NOT = {
+						has_government = gov_theocratic_monarchy
+						has_government = gov_theocratic_dictatorship
+						has_government = gov_theocratic_oligarchy
+						has_government = gov_theocratic_republic
+						has_government = gov_celestial_empire
+						has_government = gov_divine_empire
+						has_government = gov_holy_tribunal
+					}	
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<crusade_names> {<against_wnv> {[This.MainDefender.Capital.System.GetName]}}}}"
+}	# Terran Crusade against Deneb
+
+
+#---- wars declared on non-spiritualist empires, by spiritualists ----#
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			attacker = {
+				NOT = {
+						has_government = gov_theocratic_monarchy
+						has_government = gov_theocratic_dictatorship
+						has_government = gov_theocratic_oligarchy
+						has_government = gov_theocratic_republic
+						has_government = gov_celestial_empire
+						has_government = gov_divine_empire
+						has_government = gov_holy_tribunal
+					}
+			}
+			defender = {
+				OR = {
+						has_government = gov_theocratic_monarchy
+						has_government = gov_theocratic_dictatorship
+						has_government = gov_theocratic_oligarchy
+						has_government = gov_theocratic_republic
+						has_government = gov_celestial_empire
+						has_government = gov_divine_empire
+						has_government = gov_holy_tribunal
+					}		
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <secular_war_names>}"
+}	# Terran-Man Infidel's War
+
+
+#---- wars between two spiritualist empires ----#
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			attacker = {
+				OR = {
+						has_government = gov_theocratic_monarchy
+						has_government = gov_theocratic_dictatorship
+						has_government = gov_theocratic_oligarchy
+						has_government = gov_theocratic_republic
+						has_government = gov_celestial_empire
+						has_government = gov_divine_empire
+						has_government = gov_holy_tribunal
+					}	
+			}
+			defender = {
+				OR = {
+						has_government = gov_theocratic_monarchy
+						has_government = gov_theocratic_dictatorship
+						has_government = gov_theocratic_oligarchy
+						has_government = gov_theocratic_republic
+						has_government = gov_celestial_empire
+						has_government = gov_divine_empire
+						has_government = gov_holy_tribunal
+					}			
+			}
+		}
+	}
+	format = "{war_vs_adjectives {[This.MainAttacker.GetAdj] [This.MainDefender.GetAdj] <religious_war_names>}}"
+}	# Terran-Man Gods' War
+
+
+
+###	NEW-NEW WAR NAMES
+
+#	Leader-named Wars:
+
+# Conquest vs. No Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			using_war_goal = {
+                type = wg_conquest
+                owner = attacker
+            }
+			attacker = {
+				OR = {
+					has_ethic = ethic_militarist
+					has_ethic = ethic_fanatic_militarist
+				}	
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {AofB{<conquest_war_names> [This.MainDefender.Capital.System.GetName]}}}}"
+}	# Smith's Conquest of Deneb
+
+# Conquest vs. Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			using_war_goal = {
+                type = wg_conquest
+                owner = attacker
+            }
+			attacker = {
+				OR = {
+					has_ethic = ethic_militarist
+					has_ethic = ethic_fanatic_militarist
+				}
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {AofB{<conquest_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Smith's Conquest of the Planetary Coalition
+
+# Subjugation vs. No Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			using_war_goal = {
+                type = wg_subjugation
+                owner = attacker
+            }
+			attacker = {
+				OR = {
+					has_ethic = ethic_militarist
+					has_ethic = ethic_fanatic_militarist
+				}	
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {AofB{<subjugation_war_names> [This.MainDefender.Capital.System.GetName]}}}}"
+}	# Smith's Subjugation of Deneb
+
+# Subjugation vs. Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			using_war_goal = {
+                type = wg_subjugation
+                owner = attacker
+            }
+			attacker = {
+				OR = {
+					has_ethic = ethic_militarist
+					has_ethic = ethic_fanatic_militarist
+				}
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {AofB{<subjugation_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Smith's Subjugation of the Planetary Coalition
+
+# Tribute vs. No Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			using_war_goal = {
+                type = wg_tribute
+                owner = attacker
+            }
+			attacker = {
+				OR = {
+					has_ethic = ethic_militarist
+					has_ethic = ethic_fanatic_militarist
+				}
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {AofB{<tribute_war_names> [This.MainDefender.Capital.System.GetName]}}}}"
+}	# Smith's Pacification of Deneb
+
+# Tribute vs. Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			using_war_goal = {
+                type = wg_tribute
+                owner = attacker
+            }
+			attacker = {
+				OR = {
+					has_ethic = ethic_militarist
+					has_ethic = ethic_fanatic_militarist
+				}
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {AofB{<tribute_war_names> <wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Smith's Pacification of the Planetary Coalition
+
+# Plunder vs. No Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			using_war_goal = {
+                type = wg_plunder
+                owner = attacker
+            }
+			attacker = {
+				OR = {
+					has_ethic = ethic_militarist
+					has_ethic = ethic_fanatic_militarist
+				}
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {<despoliation_war_names> {<against_wnv> {[This.MainDefender.Capital.System.GetName]}}}}}"
+}	# Smith's War of Aggression against Deneb
+
+# Plunder vs. Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			using_war_goal = {
+                type = wg_plunder
+                owner = attacker
+            }
+			attacker = {
+				OR = {
+					has_ethic = ethic_militarist
+					has_ethic = ethic_fanatic_militarist
+				}
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.Leader.GetFirstName]{<empire_leaders> {<despoliation_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}}"
+}	# Smith's War of Aggression against the Planetary Coalition
+
+
+#	Despoliation Wars:
+
+# Despoliation - No Federation vs. No Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			using_war_goal = {
+                type = wg_plunder
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = no
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<despoliation_war_names> {<against_wnv> {[This.MainDefender.Capital.System.GetName]}}}}"
+}	# Terran War of Aggression against Deneb
+
+# Despoliation - No Federation vs. Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			using_war_goal = {
+                type = wg_plunder
+                owner = attacker
+            }
+			attacker = {
+				has_federation = no
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAdj] {<despoliation_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Terran War of Aggression against the Planetary Coalition
+
+# Despoliation - Federation vs. Federation
+war_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 700
+			using_war_goal = {
+                type = wg_plunder
+                owner = attacker
+            }
+			attacker = {
+				has_federation = yes
+			}
+			defender = {
+				has_federation = yes
+			}
+		}
+	}
+	format = "{[This.MainAttacker.GetAllianceName] {<despoliation_war_names> {<against_wnv> {<wnv_the> {[This.MainDefender.GetAllianceName]}}}}}"
+}	# Stellar Federation War of Aggression against the Planetary Coalition
